@@ -37,7 +37,7 @@ Falls du eine andere Programmiersprache benutzt oder weitere Einstellungen täti
 ***
 
 
-## Schritt 4
+## Schritt 5
 Damit bei jedem commit auf das Repository automatisch der CI Prozess abläuft muss du dich bei Travis einloggen ([Travis CI](https://travis-ci.org)). Dazu wird der GitHub Account verwendet.
 Füge dein Repository mit der Travis-Konfigurationsdatei hinzu. Du kannst weitere Einstellungen tätigen wann Travis die Aktion ausführen soll.
 
@@ -45,5 +45,5 @@ Füge dein Repository mit der Travis-Konfigurationsdatei hinzu. Du kannst weiter
 ***
 
 
-## Schritt 5
+## Schritt 6
 Teste deine Einstellungen indem du eine Änderung auf GitHub commitest und der CI Prozess ausgeführt wird. Wenn ein Fehler auftritt wirst du per Email benachrichtigt. Du kannst den aktuellen Stand auf der TravisCI Webseite verfolgen und Dir die Log-Files anschauen.
