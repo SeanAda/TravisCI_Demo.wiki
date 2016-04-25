@@ -1,1 +1,1 @@
-Welcome to the TravisCI_Demo wiki!
+![Img](https://travis-ci.org/SeanAda/TravisCI_Demo.svg?branch=master)
